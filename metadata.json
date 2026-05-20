@@ -1,0 +1,6 @@
+{
+  "name": "Aasan Nikaah",
+  "description": "Modern, secure, and halal Muslim matrimony app designed with simplicity, prayer-focus, and guardian alignment to make Nikaah direct and seamless.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
